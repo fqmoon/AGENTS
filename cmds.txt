@@ -1,12 +1,11 @@
 # 片段按序号拼接，每个序号在根目录里只能有一个文件。
 # 备选片段放在 variants/，永远不会被读到；切换就是搬文件：
-#   mv 030-cline.md variants/ && mv variants/030-gpt.md .
-# 本机是 WSL2 + Ubuntu 24，所以根目录里放的是 050-wsl2.md、030-cline.md。
+#   mv 050-wsl2.md variants/ && mv variants/050-windows.md .
+# 本机是 WSL2 + Ubuntu 24，所以根目录里放的是 050-wsl2.md。
 
 # WSL2 + Ubuntu 24（本机）
 python3 gen-agents-md.py ~/.pi/agent
 
-# Windows 机器：先换掉 050 和 030 两个变体，再生成。
+# Windows 机器：先换掉 050 变体，再生成。
 #   mv 050-wsl2.md variants/ && mv variants/050-windows.md .
-#   mv 030-cline.md variants/ && mv variants/030-gpt.md .
 #   python3 gen-agents-md.py ~/.pi/agent

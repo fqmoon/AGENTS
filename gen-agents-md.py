@@ -16,7 +16,7 @@ one file, so a number appearing twice is an error.  Alternative fragments for
 the same slot live in the variants/ subdirectory, which is never scanned.
 Switching a variant is a plain file move:
 
-    mv 030-gpt.md variants/ && mv variants/030-cline.md .
+    mv 050-wsl2.md variants/ && mv variants/050-windows.md .
 
 Because the scan skips subdirectories, a forgotten move silently drops that
 section; the "included fragments" line in the output header is what makes it
