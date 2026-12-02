@@ -13,20 +13,14 @@ ignored, and the scan never descends into subdirectories.
 Digits define the merge order only: the fragments are concatenated by
 ascending number, separated by a blank line.  Every number contributes exactly
 one file, so a number appearing twice is an error.  Alternative fragments for
-the same slot live in the variants/ subdirectory, which is never scanned.
-Switching a variant is a plain file move:
-
-    mv 050-wsl2.md variants/ && mv variants/050-windows.md .
-
-Because the scan skips subdirectories, a forgotten move silently drops that
-section; the "included fragments" line in the output header is what makes it
-visible.
+the same slot live under variants/ and are never scanned; see README.md for how
+the variants are told apart and swapped.
 
 The merged file starts with a short note recording the command that produced
 it: the interpreter as invoked, every argument as an absolute path, so the
 line can be pasted into a shell from any directory.  The note also lists the
-fragments that were merged, which is the only lasting evidence of which
-variant of each slot was active.
+fragments that were merged, which is the only lasting evidence of what went
+in.
 
 Usage:
 
